@@ -34,6 +34,7 @@
 |---|---|---|
 | [**Amor & Luz**](https://github.com/CarvalhoGLC/backend-amor-luz) | Site completo com backend e frontend ([frontend](https://github.com/CarvalhoGLC/frontend-amor-luz)) | Python · JavaScript |
 | [**Eventos e Ingressos**](https://github.com/CarvalhoGLC/Projeto-Eventos-e-Ingressos---Backend) | Plataforma interativa para eventos e ingressos, com usuários ([frontend](https://github.com/CarvalhoGLC/Projeto-Eventos-e-Ingressos---Frontend)) | Python · JavaScript |
+| [**LoveClothes**](https://github.com/CarvalhoGLC/LoveClothes) | Site completo com backend e frontend | Python · JavaScript |
 
 ## 📫 Vamos conversar?
 
